@@ -1,0 +1,12 @@
+img{
+    width: 250px;
+    height: 250px;
+    transition: .7s ease;
+    margin: 150px;
+}
+
+img:hover{
+    width: 350px;
+    height: 350px;
+    transition: .7s ease;
+}

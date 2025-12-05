@@ -1,0 +1,69 @@
+div{
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    
+
+}
+
+
+img{
+    /* width: 250px;
+    height: auto; */
+    width: 100%;
+    height: auto;
+    
+}
+
+.main{
+    width: 100%;
+    display: flex;
+
+
+}
+
+.box1, .box2{
+    width: 50%;
+    height: 300px;
+    background-color: cadetblue;
+}
+.box2{
+    background-color: yellow;
+}
+
+
+@media screen and (max-width:1023px) {
+    /* 1023-krejt paisjet deri te tableti ma i madh */
+    div{
+        background-color: pink;
+        /* 1023 - vlen per tableta */
+        
+    }
+    p{
+        font-size: 30px;
+    }
+}
+
+@media screen  and (max-width: 767px) {
+    div{
+        background-color: blue;
+    }
+    p{
+        font-size: 50px;
+    }
+    .main{
+        flex-direction: column-reverse;
+    }
+    
+}
+
+/* 0px - 767px (mobile) - jon te kaltert
+767px - 1023 (tablet) - jon te pink
+1023 + (laptop, pc) - jon te kuq */
+
+/* Mas pari vendosen vlerat me te mdhaja psh 1023 pastaj 767 */
+
+
+
+
+

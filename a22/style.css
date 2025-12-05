@@ -1,0 +1,56 @@
+.button{
+    width: 200px;
+    height: 50px;
+    background-color: cadetblue;
+    color: #333333;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 0px solid cadetblue;
+    transition: 1.2s ease;
+
+}
+
+.button p{
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+
+/* kem me perdor hover qe kur ta vendosim mausin mbi button ka me shku me ndryshu ngjyra e buttonit dhe e textit */
+
+.button:hover{
+    background-color: transparent;
+    border: 1px solid cadetblue;
+    transition: 1s ease;
+    transition-delay: 2s;
+    /* transition-delay mbas dy sekondave ja nis me  bo transition */
+    /* ease - i bjen transiotion q fillon kadale dhe kryhet kadale */
+    /* ease-in ja nis kadale dhe kryhet kadale dhe fillon shpejt */
+    /* ease-out qe kryhet ma kadale */
+    /* ease-in-out qe ja nis kadale vashdon shpejt dhe kryhet kadale */
+}
+
+/* kem me perdor transition qe ngjyra me u ndryshu ma kadale e jo ne sekond */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

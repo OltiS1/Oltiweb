@@ -1,0 +1,20 @@
+
+nav{
+    background-color: #ff0000;
+    width: 400px;
+    position: fixed;
+   
+    
+}
+ul, li{
+    
+    display: inline-flex;
+    float: right;
+    margin-right: 10px;
+    
+}
+
+img{
+    width: 50px;
+    
+}

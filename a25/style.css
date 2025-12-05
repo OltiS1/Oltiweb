@@ -1,0 +1,38 @@
+/* ku nje element thiret ne css eshte nje selektor */
+
+p:hover{
+    color: red;
+    transition: .3s ease-in-out;
+}
+
+/* :hover ose ndonje veti qe mundemi me shtu te ni element osht nje pseudo klase ose nje pseudo element */
+
+/* kur i referohemi te gjith elementit, psh krejt p ka me  u bo hover kemi pun me pseudo klasen edhe i perdorim vetem : */
+
+p::first-letter{
+    background-color: red;
+}
+
+p::first-line{
+    background-color: blue;
+}
+
+/* active mbasi te klikohet linku */
+
+a:active{
+    color: brown;
+    text-decoration: none;
+}
+
+/* focus kur klikojm te nje element psh input */
+
+p::after{
+    content: "Olti S...👌";
+}
+
+p::before{
+    content: "s. olti";
+}
+
+
+

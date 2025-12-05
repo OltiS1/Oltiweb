@@ -1,0 +1,32 @@
+*{
+    background-color: blue !important;
+}
+
+
+p{
+    color: red;
+    background-color: orange;
+    /* property - value  */
+}
+
+
+
+div, p{
+    background-color: aqua;
+}
+
+
+/* div > p */
+
+div + p{
+    /* p behet pjese e divi */
+
+    font-size: 30px;
+
+
+}
+
+
+
+
+/* p - selektori */

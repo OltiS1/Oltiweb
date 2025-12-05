@@ -1,0 +1,51 @@
+.main{
+    width: 200px;
+    height: 200px;
+    /* background-image: linear-gradient(red, green, blue, black); */
+    /* background-image: radial-gradient(pink,purple,blue); */
+    background-image: linear-gradient(to bottom right, red,blue);
+    background-image: url(https://natureconservancy-h.assetsadobe.com/is/image/content/dam/tnc/nature/en/photos/z/u/Zugpsitze_mountain.jpg?crop=0%2C176%2C3008%2C1654&wid=1300&hei=715&scl=2.313846153846154);
+    background-size: cover;
+    /* background-size: contain;
+    background-repeat: no-repeat; */
+    border: 1px solid blue;
+    background-position: right;
+
+}
+
+
+/* img{
+    height: 200px;
+    width: 500px;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0; margin: 0;
+        }
+        header{
+            display: flex;
+            justify-content: space-evenly ;
+            background-color: grey;
+            width: 100%;
+            height: 60px;
+            
+
+        }
+        header div{
+            align-content: center;
+            border: 1px solid white; 
+            width: 60px;
+            color: white;
+            margin: 10px 0px;
+            padding-left: 10px;
+
+        }
+        .main{
+            display: flex;
+            justify-content: space-around;
+            width: 100%;
+            height: 500px;
+            gap: 10px;
+            margin-top: 60px;
+        }
+        .main1{
+            width: 15%;
+            background-color: gray;
+            color: gray;
+            
+        
+        }
+        footer{
+            display: flex;
+            justify-content: space-around;
+            align-content: center;
+            background-color: black;
+            margin-top: 30px;
+            position: relative;
+            width: 100%;
+            height: 70px;
+            bottom: 0;
+            
+        }
+        footer div{
+            border: 1px solid white;
+            color: white;
+            width: 300px;
+            height: 20px;
+            margin: 2px 0px;
+            padding: 3px 3px;
+            margin-top: 20px;
+        }
+        @media screen and (max-width: 786px) {
+            .main1{
+                background-color: brown;
+            }
+            footer{
+                background-color: chartreuse;
+                display: table;
+            }
+        }
+
+    </style>
+    
+</head>
+<body>
+
+    <header>
+        <div>Menu 1</div>
+        <div>Menu 2</div>
+        <div>Menu 3</div>
+        <div>Menu 4</div>
+        <div>Menu 5</div>
+    </header>
+
+    <div class="main">
+        <div class="main1" >.
+            
+        </div>
+        <div class="main1">.
+            
+        </div>
+        <div class="main1">.
+            
+        </div>
+    </div>
+
+    <footer>
+        <div>Footer item</div>
+        <div>Footer item</div>
+    </footer>
+    
+</body>
+</html>

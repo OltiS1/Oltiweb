@@ -1,0 +1,41 @@
+.main{
+    /* width: 200px;
+    height: 200px; */
+    display: flex;
+    margin-left: 300px;
+    gap: 25px;
+    
+}
+
+.card1, .card2, .card3, .card4{
+    background-color: blue;
+     width: 200px;
+    height: 150px;
+    text-align: center;
+    border-radius: 9px;
+    color: white;
+    margin-top: 90px;
+    padding-top: 100px;
+    font-size: 25px;
+    
+}
+
+.card1:hover{
+    transform: scale(1.2)
+}
+
+
+.card2:hover{
+    transform: scale(1.2)
+}
+
+
+.card3:hover{
+    transform: scale(1.2)
+}
+
+
+.card4:hover{
+    transform: scale(1.2)
+}
+
